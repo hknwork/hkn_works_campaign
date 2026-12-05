@@ -2,10 +2,10 @@
   "enabled": true,
   "ticker": {
     "enabled": true,
-    "badge": "30% OFF",
+    "badge": "50% OFF",
     "items": [
       { "text": "Hurray for New Year's 2027!" },
-      { "text": "30% off everything with code {code}", "url": "/store" },
+      { "text": "50% off everything with code {code}", "url": "/store" },
       { "text": "New: HKN Football Club", "url": "/product/7775405" },
       { "text": "New: HKN Clan Wars", "url": "/product/7720446" },
       { "text": "New: HKN War Island", "url": "/product/7720491" },
@@ -18,19 +18,13 @@
     "enabled": true,
     "badge": "New Year 2027",
     "title": "Hurray for New Year's 2027!",
-    "subtitle": "30% off all premium FiveM scripts, clothing and maps",
+    "subtitle": "50% off all premium FiveM scripts, clothing and maps",
     "description": "Start the new year with the newest HKN Works releases. All scripts include lifetime updates and support.",
     "cta": { "label": "Start Shopping", "url": "/store" },
     "secondaryCta": { "label": "Details", "url": "/blog" },
     "endsAt": "2027-01-07T23:59:00Z",
     "color": "cyan",
     "showConfetti": false
-  },
-  "discount": {
-    "enabled": false,
-    "badge": "%25 İndirim",
-    "label": "25% Discount",
-    "description": "All products"
   },
   "coupon": {
     "enabled": true,
