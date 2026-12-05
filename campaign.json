@@ -1,20 +1,28 @@
 {
   "enabled": true,
+  "ticker": {
+    "enabled": true,
+    "badge": "30% OFF",
+    "items": [
+      { "text": "Hurray for New Year's 2027!" },
+      { "text": "30% off everything with code {code}", "url": "/store" },
+      { "text": "New: HKN Football Club", "url": "/product/7775405" },
+      { "text": "New: HKN Clan Wars", "url": "/product/7720446" },
+      { "text": "New: HKN War Island", "url": "/product/7720491" },
+      { "text": "New: HKN War Props", "url": "/product/7724833" },
+      { "text": "HKN Love Menu is now available open source", "url": "/product/7845828" },
+      { "text": "Use code {code} at checkout" }
+    ]
+  },
   "campaign": {
     "enabled": true,
-    "badge": "Our New Game Is Coming Soon",
-    "title": "30% Coupon Code for Our New Game",
-    "subtitle": "All premium FiveM & Clothing items are on sale",
-    "description": "Get the most advanced FiveM scripts at unbelievable prices. All scripts include lifetime updates and special support.",
-    "cta": {
-      "label": "Start Shopping",
-      "url": "/store"
-    },
-    "secondaryCta": {
-      "label": "Details",
-      "url": "/blog"
-    },
-    "endsAt": "2026-07-01T23:59:00Z",
+    "badge": "New Year 2027",
+    "title": "Hurray for New Year's 2027!",
+    "subtitle": "30% off all premium FiveM scripts, clothing and maps",
+    "description": "Start the new year with the newest HKN Works releases. All scripts include lifetime updates and support.",
+    "cta": { "label": "Start Shopping", "url": "/store" },
+    "secondaryCta": { "label": "Details", "url": "/blog" },
+    "endsAt": "2027-01-07T23:59:00Z",
     "color": "cyan",
     "showConfetti": false
   },
@@ -26,19 +34,16 @@
   },
   "coupon": {
     "enabled": true,
-    "code": "BEETWENEMPIRES",
+    "code": "NEWYEAR2027",
     "label": "Coupon Code",
     "description": "Apply at checkout",
     "copyable": true
   },
   "announcement": {
     "enabled": true,
-    "icon": "🎉",
-    "title": "Crosshair Script Released!",
-    "body": "The advanced & optimized Crosshair script is now available in our store!",
-    "link": {
-      "label": "Check it out",
-      "url": "/product/7549331"
-    }
+    "icon": "⚽",
+    "title": "HKN Football Club Released!",
+    "body": "Two pitches, full matches and a snack bar. Now available in our store!",
+    "link": { "label": "Check it out", "url": "/product/7775405" }
   }
 }
