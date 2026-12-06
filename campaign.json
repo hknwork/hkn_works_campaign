@@ -3,22 +3,34 @@
   "ticker": {
     "enabled": true,
     "badge": "50% OFF",
+    "badge_tr": "%50 İNDİRİM",
+    "badge_de": "50 % RABATT",
+    "badge_es": "50 % DE DESCUENTO",
+    "badge_pt": "50% DE DESCONTO",
     "items": [
-      { "text": "Hurray for New Year's 2027!" },
-      { "text": "50% off everything with code {code}", "url": "/store" },
-      { "text": "New: HKN Football Club", "url": "/product/7775405" },
-      { "text": "New: HKN Clan Wars", "url": "/product/7720446" },
-      { "text": "New: HKN War Island", "url": "/product/7720491" },
-      { "text": "New: HKN War Props", "url": "/product/7724833" },
-      { "text": "HKN Love Menu is now available open source", "url": "/product/7845828" },
-      { "text": "Use code {code} at checkout" }
+      { "text": "Hurray for New Year's 2027!", "text_tr": "2027 yeni yılınız kutlu olsun!", "text_de": "Hurra, das neue Jahr 2027 ist da!", "text_es": "¡Feliz Año Nuevo 2027!", "text_pt": "Feliz Ano Novo de 2027!" },
+      { "text": "50% off everything with code {code}", "url": "/store", "text_tr": "{code} koduyla her şeyde %50 indirim", "text_de": "50 % Rabatt auf alles mit dem Code {code}", "text_es": "50 % de descuento en todo con el código {code}", "text_pt": "50% de desconto em tudo com o código {code}" },
+      { "text": "New: HKN Football Club", "url": "/product/7775405", "text_tr": "Yeni: HKN Football Club", "text_de": "Neu: HKN Football Club", "text_es": "Nuevo: HKN Football Club", "text_pt": "Novo: HKN Football Club" },
+      { "text": "New: HKN Clan Wars", "url": "/product/7720446", "text_tr": "Yeni: HKN Clan Wars", "text_de": "Neu: HKN Clan Wars", "text_es": "Nuevo: HKN Clan Wars", "text_pt": "Novo: HKN Clan Wars" },
+      { "text": "New: HKN War Island", "url": "/product/7720491", "text_tr": "Yeni: HKN War Island", "text_de": "Neu: HKN War Island", "text_es": "Nuevo: HKN War Island", "text_pt": "Novo: HKN War Island" },
+      { "text": "New: HKN War Props", "url": "/product/7724833", "text_tr": "Yeni: HKN War Props", "text_de": "Neu: HKN War Props", "text_es": "Nuevo: HKN War Props", "text_pt": "Novo: HKN War Props" },
+      { "text": "HKN Love Menu is now available open source", "url": "/product/7845828", "text_tr": "HKN Love Menu artık açık kaynak olarak da satışta", "text_de": "HKN Love Menu gibt es jetzt auch als Open Source", "text_es": "HKN Love Menu ya está disponible en código abierto", "text_pt": "O HKN Love Menu agora também está disponível em código aberto" },
+      { "text": "Use code {code} at checkout", "text_tr": "Ödemede {code} kodunu kullanın", "text_de": "Nutze an der Kasse den Code {code}", "text_es": "Usa el código {code} al pagar", "text_pt": "Use o código {code} no checkout" }
     ]
   },
   "campaign": {
     "enabled": true,
     "badge": "New Year 2027",
     "title": "Hurray for New Year's 2027!",
+    "title_tr": "2027 yeni yılınız kutlu olsun!",
+    "title_de": "Hurra, das neue Jahr 2027 ist da!",
+    "title_es": "¡Feliz Año Nuevo 2027!",
+    "title_pt": "Feliz Ano Novo de 2027!",
     "subtitle": "50% off all premium FiveM scripts, clothing and maps",
+    "subtitle_tr": "Tüm premium FiveM scriptleri, kıyafetler ve haritalarda %50 indirim",
+    "subtitle_de": "50 % Rabatt auf alle Premium FiveM Scripts, Kleidung und Maps",
+    "subtitle_es": "50 % de descuento en todos los scripts, ropa y mapas premium de FiveM",
+    "subtitle_pt": "50% de desconto em todos os scripts, roupas e mapas premium de FiveM",
     "description": "Start the new year with the newest HKN Works releases. All scripts include lifetime updates and support.",
     "cta": { "label": "Start Shopping", "url": "/store" },
     "secondaryCta": { "label": "Details", "url": "/blog" },
@@ -37,6 +49,10 @@
     "enabled": true,
     "icon": "⚽",
     "title": "HKN Football Club Released!",
+    "title_tr": "HKN Football Club çıktı!",
+    "title_de": "HKN Football Club ist da!",
+    "title_es": "¡Ya salió HKN Football Club!",
+    "title_pt": "HKN Football Club foi lançado!",
     "body": "Two pitches, full matches and a snack bar. Now available in our store!",
     "link": { "label": "Check it out", "url": "/product/7775405" }
   }
